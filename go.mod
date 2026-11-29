@@ -106,7 +106,7 @@ replace github.com/hashicorp/go-retryablehttp => github.com/hashicorp/go-retryab
 
 replace github.com/opencontainers/runc => github.com/opencontainers/runc v1.6.0
 
-replace github.com/ulikunitz/xz => github.com/ulikunitz/xz v0.5.17
+replace github.com/ulikunitz/xz => github.com/ulikunitz/xz v0.5.18
 
 replace go.opentelemetry.io/otel => go.opentelemetry.io/otel v1.47.0
 
